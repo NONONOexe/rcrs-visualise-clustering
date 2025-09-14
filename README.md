@@ -7,10 +7,10 @@
 
 初めてRを利用する場合には、次の[Binder](https://mybinder.org/)のバッチから、RStudio Serverを起動させて、ウェブブラウザ上で確認することもできます（起動には少し時間がかかります）。
 
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/NONONOexe/rcrs-visualise-clustering/develop?urlpath=rstudio)
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/NONONOexe/rcrs-visualise-clustering/main?urlpath=rstudio)
 
 
-ローカルにRの環境が整っている場合には、 このリポジトリをクローンし、[`visualize-cluster.R`](visualize-cluster.R) を実行することで、クラスタリング結果を可視化できます。
+ローカルにRの環境が整っている場合には、 このリポジトリをクローンし、[`visualise-cluster.R`](visualise-cluster.R) を実行することで、クラスタリング結果を可視化できます。
 
 
 ## ライセンス
